@@ -3,7 +3,7 @@
 > Preload featured images, fonts, CSS, and JavaScript to improve **Largest Contentful Paint (LCP)** and your **Core Web Vitals (CWV)** score in Google Lighthouse.
 
 [![License: GPL v2+](https://img.shields.io/badge/License-GPLv2%2B-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-![WordPress tested](https://img.shields.io/badge/WordPress-tested%207.0-21759b.svg)
+![WordPress tested](https://img.shields.io/badge/WordPress-tested%207.2-21759b.svg)
 ![Requires PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)
 
 A lightweight WordPress plugin that adds resource hints (`rel=preload`) so the browser fetches your most important assets sooner.
@@ -84,6 +84,12 @@ assets/images/           Icons used in the admin UI
 ## Changelog
 
 See [`readme.txt`](readme.txt) for the full changelog. Latest:
+
+### 2.2.3
+- Tested up to WordPress 7.2 and PHP 8.6.
+
+### 2.2.2
+- Tested up to WordPress 7.1.
 
 ### 2.2.1
 - Exclude development, test, and build files from the published plugin package to reduce its size.
